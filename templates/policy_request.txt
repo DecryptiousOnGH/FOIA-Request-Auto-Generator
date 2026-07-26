@@ -1,0 +1,38 @@
+To: {{ contact_name }}
+{{ agency_name }}
+{{ agency_address }}
+
+Date: {{ date }}
+
+Re: Public Records Request — ALPR Policies, Training Materials, and Privacy Impact Assessments
+
+Dear Records Officer,
+
+Pursuant to the {{ state_law_name }} ({{ state_statute }}), I hereby request access to and copies of the following public records:
+
+1. The current written policy governing the use, retention, and sharing of ALPR data by {{ agency_name }}, including any draft versions under consideration.
+
+2. All training materials, presentations, manuals, or guidelines provided to officers/agents regarding ALPR operation, data access, and privacy protections.
+
+3. Any Privacy Impact Assessment (PIA), Data Protection Impact Assessment (DPIA), or similar evaluation conducted regarding ALPR deployment.
+
+4. Any audits — internal or external — of ALPR data access, usage, or security conducted during the period {{ audit_period }}.
+
+5. Any citizen complaints or internal investigations related to ALPR misuse, unauthorized access, or data breaches.
+
+6. Any memoranda, emails, or correspondence between {{ agency_name }} and ALPR vendors regarding data retention periods, deletion schedules, or data ownership.
+
+7. Any policies regarding officer access to ALPR data from personal devices or off-duty.
+
+Please provide these records in electronic format if available. I agree to pay reasonable fees not to exceed ${{ fee_limit }} without prior notice.
+
+Under {{ state_statute }}, you are required to respond {% if response_days == "Promptly" %}promptly{% else %}within {{ response_days }} business days{% endif %}. If any portion is exempt, please specify the statutory basis.
+
+If denied or not responded to timely, I reserve the right to pursue remedies through {{ appeal_process }}.
+
+Sincerely,
+
+{{ requester_name }}
+{{ requester_address }}
+{{ requester_email }}
+{{ requester_phone }}

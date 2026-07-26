@@ -1,0 +1,38 @@
+To: {{ contact_name }}
+{{ agency_name }}
+{{ agency_address }}
+
+Date: {{ date }}
+
+Re: Public Records Request — ALPR Usage Statistics and Query Logs
+
+Dear Records Officer,
+
+Pursuant to the {{ state_law_name }} ({{ state_statute }}), I hereby request access to and copies of the following public records:
+
+1. The total number of ALPR scans/reads captured by {{ agency_name }} for each month during the period {{ date_range }}, broken down by camera location if available.
+
+2. The total number of ALPR database queries conducted by {{ agency_name }} officers/agents for each month during the period {{ date_range }}.
+
+3. A log or summary of all "hot list" or "alert list" queries, including the number of queries, the agencies originating the lists, and the hit rates.
+
+4. Any statistics on the number of ALPR-derived leads that resulted in arrests, citations, or investigative contacts.
+
+5. A breakdown of ALPR query types (e.g., stolen vehicle, missing person, warrant, Amber Alert, administrative/custom).
+
+6. Any internal reports, dashboards, or analytics generated from ALPR data.
+
+7. The number of times ALPR data was shared with or accessed by federal agencies (including but not limited to ICE, FBI, DEA, ATF, DHS) during the period {{ date_range }}.
+
+Please provide these records in electronic format (CSV, Excel, or PDF) if available. I agree to pay reasonable fees for duplication not to exceed ${{ fee_limit }} without prior notice.
+
+Under {{ state_statute }}, you are required to respond to this request {% if response_days == "Promptly" %}promptly{% else %}within {{ response_days }} business days{% endif %}. If you determine that any portion is exempt, please provide a written statement specifying the statutory basis.
+
+If denied or not responded to timely, I reserve the right to pursue remedies through {{ appeal_process }}.
+
+Sincerely,
+
+{{ requester_name }}
+{{ requester_address }}
+{{ requester_email }}
+{{ requester_phone }}

@@ -1,0 +1,38 @@
+To: {{ contact_name }}
+{{ agency_name }}
+{{ agency_address }}
+
+Date: {{ date }}
+
+Re: Public Records Request — ALPR Vendor Contract and Procurement Documents
+
+Dear Records Officer,
+
+Pursuant to the {{ state_law_name }} ({{ state_statute }}), I hereby request access to and copies of the following public records:
+
+1. The complete executed contract(s) between {{ agency_name }} and any Automatic License Plate Reader (ALPR) vendor, including but not limited to {{ vendor_list }}.
+
+2. All amendments, addenda, and modifications to said contract(s).
+
+3. All Requests for Proposals (RFPs), Requests for Quotes (RFQs), or bidding documents related to the procurement of ALPR technology.
+
+4. All invoices, payment records, and budget line items showing costs associated with ALPR technology for the fiscal years {{ fiscal_years }}.
+
+5. Any memoranda of understanding (MOUs) or data sharing agreements between {{ agency_name }} and other agencies regarding ALPR data.
+
+6. Any documents showing federal grant funding or equipment transfers (such as through the Department of Homeland Security or DOJ) related to ALPR systems.
+
+Please provide these records in electronic format (PDF or native format) if available, as this will minimize copying costs and environmental impact. I agree to pay reasonable fees for duplication not to exceed ${{ fee_limit }} without prior notice, as provided under {{ state_statute }}.
+
+Under {{ state_statute }}, you are required to respond to this request {% if response_days == "Promptly" %}promptly{% else %}within {{ response_days }} business days{% endif %}. If you determine that any portion of this request is exempt from disclosure, please provide a written statement specifying the statutory basis for each exemption and segregating any exempt portions from the disclosed material.
+
+If you deny this request in whole or in part, or if you fail to respond within the statutory timeframe, I reserve the right to pursue all available administrative and judicial remedies, including appeal to {{ appeal_process }}.
+
+Thank you for your attention to this matter.
+
+Sincerely,
+
+{{ requester_name }}
+{{ requester_address }}
+{{ requester_email }}
+{{ requester_phone }}

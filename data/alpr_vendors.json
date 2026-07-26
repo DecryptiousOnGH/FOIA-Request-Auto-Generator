@@ -1,0 +1,133 @@
+{
+  "vendors": [
+    {
+      "name": "Flock Safety",
+      "aliases": ["Flock", "FlockSafety"],
+      "known_contract_terms": [
+        "Per-camera annual subscription",
+        "Cloud-based data storage",
+        "Real-time alerting",
+        "Hot list monitoring",
+        "Data shared with neighboring agencies",
+        "ICE access through information sharing agreements"
+      ],
+      "data_retention": "Typically 30 days to 1 year depending on contract",
+      "privacy_concerns": [
+        "Nationwide data sharing network",
+        "No warrant required for queries",
+        "ICE and federal agency access",
+        "Camera locations not always disclosed to public"
+      ]
+    },
+    {
+      "name": "Motorola Solutions",
+      "aliases": ["Motorola", "Motorola ALPR"],
+      "known_contract_terms": [
+        "License plate recognition integration",
+        "Command center software",
+        "Data analytics platform",
+        "Multi-agency sharing capabilities"
+      ],
+      "data_retention": "Configurable, typically 90 days to 2 years",
+      "privacy_concerns": [
+        "Integration with other surveillance systems",
+        "Facial recognition pairing capabilities",
+        "Extensive federal law enforcement partnerships"
+      ]
+    },
+    {
+      "name": "Vigilant Solutions / Motorola",
+      "aliases": ["Vigilant", "Vigilant Solutions", "LEARN system"],
+      "known_contract_terms": [
+        "LEARN database access",
+        "Historical data queries",
+        "Private data sharing agreements",
+        "Commercial data aggregation"
+      ],
+      "data_retention": "Up to 5 years in LEARN database",
+      "privacy_concerns": [
+        "Massive commercial database",
+        "Private company access to law enforcement data",
+        "Location tracking over extended periods",
+        "Data sold to insurance companies and private entities"
+      ]
+    },
+    {
+      "name": "Rekor Systems",
+      "aliases": ["Rekor", "Rekor Scout", "OpenALPR"],
+      "known_contract_terms": [
+        "OpenALPR technology",
+        "Cloud and on-premise options",
+        "Open source roots with commercial licensing",
+        "API access for integrations"
+      ],
+      "data_retention": "Variable by deployment",
+      "privacy_concerns": [
+        "Open source origins make replication easy",
+        "API-first design enables widespread integration",
+        "Less transparency on data sharing practices"
+      ]
+    },
+    {
+      "name": "Genetec",
+      "aliases": ["Genetec", "Genetec AutoVu"],
+      "known_contract_terms": [
+        "AutoVu ALPR system",
+        "Unified security platform integration",
+        "On-premise and cloud hybrid",
+        "Custom analytics and reporting"
+      ],
+      "data_retention": "Configurable by agency policy",
+      "privacy_concerns": [
+        "Deep integration with video surveillance",
+        "Cross-system analytics",
+        "Limited public documentation on data practices"
+      ]
+    },
+    {
+      "name": "Leonardo / Elsag",
+      "aliases": ["Leonardo", "Elsag", "ELSAG ALPR"],
+      "known_contract_terms": [
+        "Mobile and fixed ALPR units",
+        "Federal law enforcement contracts",
+        "International deployment experience"
+      ],
+      "data_retention": "Classified in many federal contracts",
+      "privacy_concerns": [
+        "Heavy federal and military contracts",
+        "Limited civilian oversight",
+        "Export of surveillance technology"
+      ]
+    },
+    {
+      "name": "Perceptics",
+      "aliases": ["Perceptics"],
+      "known_contract_terms": [
+        "Border and port of entry ALPR",
+        "Federal contract specialist",
+        "Under-vehicle imaging integration"
+      ],
+      "data_retention": "Federal retention schedules",
+      "privacy_concerns": [
+        "CBP and DHS primary vendor",
+        "Border surveillance expansion",
+        "Data shared across federal agencies"
+      ]
+    },
+    {
+      "name": "Neology / IDEMIA",
+      "aliases": ["Neology", "IDEMIA", "3M ALPR"],
+      "known_contract_terms": [
+        "Formerly 3M ALPR division",
+        "DMV and tolling integration",
+        "Identity management pairing"
+      ],
+      "data_retention": "Linked to DMV record retention",
+      "privacy_concerns": [
+        "Direct DMV database access",
+        "Identity verification cross-referencing",
+        "International biometric company ownership"
+      ]
+    }
+  ]
+}

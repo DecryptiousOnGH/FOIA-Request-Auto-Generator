@@ -1,0 +1,38 @@
+To: {{ contact_name }}
+{{ agency_name }}
+{{ agency_address }}
+
+Date: {{ date }}
+
+Re: Public Records Request — ALPR Data Retention and Deletion Practices
+
+Dear Records Officer,
+
+Pursuant to the {{ state_law_name }} ({{ state_statute }}), I hereby request access to and copies of the following public records:
+
+1. The current ALPR data retention schedule, specifying how long plate reads, location data, and associated metadata are stored.
+
+2. Any documents showing the actual retention periods practiced by {{ agency_name }}, as opposed to stated policy.
+
+3. All records of ALPR data deletion events during the period {{ date_range }}, including the volume of data deleted, the date of deletion, and the method of deletion.
+
+4. Any contracts or agreements with ALPR vendors regarding data ownership, vendor access to stored data, and vendor data retention obligations.
+
+5. Any policies or procedures for handling ALPR data that is erroneously collected (e.g., non-target vehicles, private property scans).
+
+6. Any logs showing access to ALPR data by vendor personnel or contractors.
+
+7. Any certifications or audits confirming compliance with stated retention and deletion policies.
+
+Please provide these records in electronic format if available. I agree to pay reasonable fees not to exceed ${{ fee_limit }} without prior notice.
+
+Under {{ state_statute }}, you are required to respond {% if response_days == "Promptly" %}promptly{% else %}within {{ response_days }} business days{% endif %}. If any portion is exempt, please specify the statutory basis.
+
+If denied or not responded to timely, I reserve the right to pursue remedies through {{ appeal_process }}.
+
+Sincerely,
+
+{{ requester_name }}
+{{ requester_address }}
+{{ requester_email }}
+{{ requester_phone }}

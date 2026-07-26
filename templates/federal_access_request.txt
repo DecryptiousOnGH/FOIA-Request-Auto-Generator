@@ -1,0 +1,43 @@
+To: {{ contact_name }}
+{{ agency_name }}
+{{ agency_address }}
+
+Date: {{ date }}
+
+Re: Public Records Request — Federal Agency Access to ALPR Data
+
+Dear Records Officer,
+
+Pursuant to the {{ state_law_name }} ({{ state_statute }}), I hereby request access to and copies of the following public records:
+
+1. All memoranda of understanding (MOUs), information sharing agreements, or contractual provisions allowing federal agencies access to ALPR data collected by {{ agency_name }}.
+
+2. A log of all instances during the period {{ date_range }} where ALPR data was queried, accessed, or received by:
+   - U.S. Immigration and Customs Enforcement (ICE)
+   - U.S. Customs and Border Protection (CBP)
+   - Federal Bureau of Investigation (FBI)
+   - Drug Enforcement Administration (DEA)
+   - Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)
+   - Department of Homeland Security (DHS)
+   - Any other federal agency
+
+3. Any requests from federal agencies for ALPR data, including subpoenas, warrants, administrative requests, or informal requests, and the agency's response to each.
+
+4. Any payments, reimbursements, or grants received from federal agencies in exchange for ALPR data access or sharing.
+
+5. Any training or coordination sessions conducted with federal agencies regarding ALPR data sharing.
+
+6. Any legal opinions or analyses conducted by {{ agency_name }} or its counsel regarding the legality of sharing ALPR data with federal immigration authorities.
+
+Please provide these records in electronic format if available. I agree to pay reasonable fees not to exceed ${{ fee_limit }} without prior notice.
+
+Under {{ state_statute }}, you are required to respond {% if response_days == "Promptly" %}promptly{% else %}within {{ response_days }} business days{% endif %}. If any portion is exempt, please specify the statutory basis.
+
+If denied or not responded to timely, I reserve the right to pursue remedies through {{ appeal_process }}.
+
+Sincerely,
+
+{{ requester_name }}
+{{ requester_address }}
+{{ requester_email }}
+{{ requester_phone }}

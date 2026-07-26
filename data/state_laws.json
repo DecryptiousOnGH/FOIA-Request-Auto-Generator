@@ -1,0 +1,514 @@
+{
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "law_name": "Alabama Open Records Act",
+      "statute": "Ala. Code § 36-12-40",
+      "fee_limit": "$0.25 per page",
+      "response_days": 10,
+      "appeal_process": "Alabama Court of Civil Appeals",
+      "notes": "No specific ALPR statute. General public records law applies.",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "AK": {
+      "name": "Alaska",
+      "law_name": "Alaska Public Records Act",
+      "statute": "AS 40.25.110 - 40.25.125",
+      "fee_limit": "Actual cost of duplication",
+      "response_days": 10,
+      "appeal_process": "Office of the Attorney General or Superior Court",
+      "notes": "Broad public records access. ALPR data may be exempt under AS 40.25.120(a)(6) if part of ongoing investigation.",
+      "contact_template": "Records Officer, {agency}"
+    },
+    "AZ": {
+      "name": "Arizona",
+      "law_name": "Arizona Public Records Law",
+      "statute": "A.R.S. § 39-121 et seq.",
+      "fee_limit": "$0.25 per page or actual cost",
+      "response_days": "Promptly (no statutory deadline)",
+      "appeal_process": "Arizona Superior Court",
+      "notes": "ALPR data generally public unless part of law enforcement investigation. See A.R.S. § 39-122.",
+      "contact_template": "Public Records Coordinator, {agency}"
+    },
+    "AR": {
+      "name": "Arkansas",
+      "law_name": "Arkansas Freedom of Information Act",
+      "statute": "Ark. Code Ann. § 25-19-101 et seq.",
+      "fee_limit": "Actual cost of reproduction",
+      "response_days": 3,
+      "appeal_process": "Arkansas Attorney General or Circuit Court",
+      "notes": "One of the strongest FOIA laws. ALPR contracts and aggregate data likely public.",
+      "contact_template": "FOIA Officer, {agency}"
+    },
+    "CA": {
+      "name": "California",
+      "law_name": "California Public Records Act",
+      "statute": "Gov. Code § 6250 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 10,
+      "appeal_process": "Superior Court or Public Records Act lawsuit",
+      "notes": "SB 34 (2015) regulates ALPR data. Agencies must have usage and privacy policies. Aggregate data generally public under PRA.",
+      "contact_template": "Custodian of Records, {agency}"
+    },
+    "CO": {
+      "name": "Colorado",
+      "law_name": "Colorado Open Records Act",
+      "statute": "C.R.S. § 24-72-201 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 3,
+      "appeal_process": "District Court or Colorado Attorney General",
+      "notes": "HB 14-1289 requires ALPR data destruction after 3 years. Aggregate stats and policies are public.",
+      "contact_template": "Open Records Officer, {agency}"
+    },
+    "CT": {
+      "name": "Connecticut",
+      "law_name": "Connecticut Freedom of Information Act",
+      "statute": "Conn. Gen. Stat. § 1-200 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 4,
+      "appeal_process": "Connecticut Freedom of Information Commission",
+      "notes": "Strong FOIC enforcement. ALPR policies and contracts subject to disclosure.",
+      "contact_template": "FOI Officer, {agency}"
+    },
+    "DE": {
+      "name": "Delaware",
+      "law_name": "Delaware Freedom of Information Act",
+      "statute": "29 Del. C. § 10001 et seq.",
+      "fee_limit": "Reasonable fees",
+      "response_days": 15,
+      "appeal_process": "Delaware Attorney General or Superior Court",
+      "notes": "ALPR data may be exempt under § 10002(l)(2) if part of criminal investigation.",
+      "contact_template": "FOIA Coordinator, {agency}"
+    },
+    "FL": {
+      "name": "Florida",
+      "law_name": "Florida Sunshine Law",
+      "statute": "Fla. Stat. § 119.01 et seq.",
+      "fee_limit": "$0.15 per page (up to 8.5x14), $0.20 per double-sided",
+      "response_days": "Promptly",
+      "appeal_process": "Circuit Court",
+      "notes": "One of the most open records laws. ALPR contracts, policies, and aggregate data are public. Individual plate data exempt under § 119.071(2)(c) if active investigation.",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "GA": {
+      "name": "Georgia",
+      "law_name": "Georgia Open Records Act",
+      "statute": "O.C.G.A. § 50-18-70 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 3,
+      "appeal_process": "Superior Court",
+      "notes": "ALPR data generally public unless part of pending investigation or prosecution.",
+      "contact_template": "Open Records Officer, {agency}"
+    },
+    "HI": {
+      "name": "Hawaii",
+      "law_name": "Hawaii Uniform Information Practices Act",
+      "statute": "HRS § 92F-1 et seq.",
+      "fee_limit": "Reasonable fees",
+      "response_days": 10,
+      "appeal_process": "Office of Information Practices or Circuit Court",
+      "notes": "ALPR policies and contracts subject to UIPA. Individual records may be personal.",
+      "contact_template": "Records Access Officer, {agency}"
+    },
+    "ID": {
+      "name": "Idaho",
+      "law_name": "Idaho Public Records Act",
+      "statute": "Idaho Code § 74-101 et seq.",
+      "fee_limit": "Actual cost",
+      "response_days": 3,
+      "appeal_process": "District Court",
+      "notes": "ALPR contracts and policies are public records. Individual plate data may be investigatory.",
+      "contact_template": "Public Records Custodian, {agency}"
+    },
+    "IL": {
+      "name": "Illinois",
+      "law_name": "Illinois Freedom of Information Act",
+      "statute": "5 ILCS 140/1 et seq.",
+      "fee_limit": "$0.15 per page (first 50 free for non-commercial)",
+      "response_days": 5,
+      "appeal_process": "Illinois Attorney General Public Access Counselor or Circuit Court",
+      "notes": "Strong FOIA. ALPR vendor contracts and aggregate statistics are public. See 5 ILCS 140/7(1)(c) for law enforcement exemptions.",
+      "contact_template": "FOIA Officer, {agency}"
+    },
+    "IN": {
+      "name": "Indiana",
+      "law_name": "Indiana Access to Public Records Act",
+      "statute": "IC 5-14-3-1 et seq.",
+      "fee_limit": "Actual cost of duplication",
+      "response_days": 7,
+      "appeal_process": "Public Access Counselor or Circuit/Superior Court",
+      "notes": "ALPR contracts and policies are public. Individual plate records may be investigatory.",
+      "contact_template": "Public Access Officer, {agency}"
+    },
+    "IA": {
+      "name": "Iowa",
+      "law_name": "Iowa Open Records Law",
+      "statute": "Iowa Code § 22.1 et seq.",
+      "fee_limit": "Actual cost",
+      "response_days": "Promptly, within 10-20 days for complex",
+      "appeal_process": "Iowa Public Information Board or District Court",
+      "notes": "ALPR contracts and policies subject to disclosure. Individual records may be confidential under § 22.7(5).",
+      "contact_template": "Custodian of Records, {agency}"
+    },
+    "KS": {
+      "name": "Kansas",
+      "law_name": "Kansas Open Records Act",
+      "statute": "K.S.A. 45-215 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 3,
+      "appeal_process": "District Court",
+      "notes": "ALPR contracts and policies are public. Individual plate data may be investigatory under K.S.A. 45-221(a)(10).",
+      "contact_template": "KORA Officer, {agency}"
+    },
+    "KY": {
+      "name": "Kentucky",
+      "law_name": "Kentucky Open Records Act",
+      "statute": "KRS § 61.870 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 3,
+      "appeal_process": "Kentucky Attorney General or Circuit Court",
+      "notes": "Strong open records law. ALPR contracts and policies are public. Individual records may be exempt under KRS 61.878(1)(h).",
+      "contact_template": "Official Custodian, {agency}"
+    },
+    "LA": {
+      "name": "Louisiana",
+      "law_name": "Louisiana Public Records Law",
+      "statute": "La. R.S. 44:1 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 3,
+      "appeal_process": "District Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt if part of pending criminal litigation.",
+      "contact_template": "Custodian of Records, {agency}"
+    },
+    "ME": {
+      "name": "Maine",
+      "law_name": "Maine Freedom of Access Act",
+      "statute": "1 M.R.S. § 400 et seq.",
+      "fee_limit": "Reasonable fees",
+      "response_days": 5,
+      "appeal_process": "Maine Superior Court",
+      "notes": "Strong FOAA. ALPR contracts and policies are public. Individual records may be confidential under 1 M.R.S. § 402(3).",
+      "contact_template": "Public Access Officer, {agency}"
+    },
+    "MD": {
+      "name": "Maryland",
+      "law_name": "Maryland Public Information Act",
+      "statute": "Md. Code, GP § 4-101 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 30,
+      "appeal_process": "Maryland Public Information Act Compliance Board or Circuit Court",
+      "notes": "30-day response is longer than most states. ALPR contracts and policies are public. Individual records may be investigatory under § 4-301.",
+      "contact_template": "Custodian of Records, {agency}"
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "law_name": "Massachusetts Public Records Law",
+      "statute": "M.G.L. c. 66, § 10",
+      "fee_limit": "$0.05 per page",
+      "response_days": 10,
+      "appeal_process": "Supervisor of Records or Superior Court",
+      "notes": "Strong law. ALPR contracts and policies are public. Individual records may be exempt under c. 4, § 7(26).",
+      "contact_template": "Records Access Officer, {agency}"
+    },
+    "MI": {
+      "name": "Michigan",
+      "law_name": "Michigan Freedom of Information Act",
+      "statute": "MCL 15.231 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 5,
+      "appeal_process": "Michigan Court of Claims or Circuit Court",
+      "notes": "Strong FOIA. ALPR contracts and policies are public. Individual records may be exempt under MCL 15.243(1)(d).",
+      "contact_template": "FOIA Coordinator, {agency}"
+    },
+    "MN": {
+      "name": "Minnesota",
+      "law_name": "Minnesota Data Practices Act",
+      "statute": "Minn. Stat. § 13.01 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": "Promptly",
+      "appeal_process": "Minnesota Department of Administration or District Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be not public under § 13.82 (criminal investigative data).",
+      "contact_template": "Responsible Authority, {agency}"
+    },
+    "MS": {
+      "name": "Mississippi",
+      "law_name": "Mississippi Public Records Act",
+      "statute": "Miss. Code Ann. § 25-61-1 et seq.",
+      "fee_limit": "Actual cost",
+      "response_days": 1,
+      "appeal_process": "Chancery Court",
+      "notes": "One of the fastest response requirements. ALPR contracts and policies are public. Individual records may be exempt under § 25-61-11.",
+      "contact_template": "Custodian of Records, {agency}"
+    },
+    "MO": {
+      "name": "Missouri",
+      "law_name": "Missouri Sunshine Law",
+      "statute": "RSMo § 610.010 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 3,
+      "appeal_process": "Circuit Court or Missouri Attorney General",
+      "notes": "Strong Sunshine Law. ALPR contracts and policies are public. Individual records may be closed under § 610.100 (investigatory reports).",
+      "contact_template": "Custodian of Records, {agency}"
+    },
+    "MT": {
+      "name": "Montana",
+      "law_name": "Montana Public Records Act",
+      "statute": "MCA § 2-6-101 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": "Promptly",
+      "appeal_process": "District Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be confidential under § 2-6-102(6).",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "NE": {
+      "name": "Nebraska",
+      "law_name": "Nebraska Public Records Law",
+      "statute": "Neb. Rev. Stat. § 84-712 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 4,
+      "appeal_process": "District Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under § 84-712.05 (law enforcement records).",
+      "contact_template": "Public Records Officer, {agency}"
+    },
+    "NV": {
+      "name": "Nevada",
+      "law_name": "Nevada Public Records Act",
+      "statute": "NRS § 239.010 et seq.",
+      "fee_limit": "$0.50 per page",
+      "response_days": 5,
+      "appeal_process": "District Court",
+      "notes": "Higher fee limit. ALPR contracts and policies are public. Individual records may be confidential under NRS 239.0105.",
+      "contact_template": "Records Officer, {agency}"
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "law_name": "New Hampshire Right-to-Know Law",
+      "statute": "RSA 91-A:1 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 5,
+      "appeal_process": "Superior Court",
+      "notes": "Strong law. ALPR contracts and policies are public. Individual records may be exempt under RSA 91-A:5 (investigatory).",
+      "contact_template": "Right-to-Know Officer, {agency}"
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "law_name": "New Jersey Open Public Records Act",
+      "statute": "N.J.S.A. 47:1A-1 et seq.",
+      "fee_limit": "$0.05 per page (first 20 free)",
+      "response_days": 7,
+      "appeal_process": "Government Records Council or Superior Court",
+      "notes": "Strong OPRA. ALPR contracts and policies are public. Individual records may be exempt under N.J.S.A. 47:1A-1.1 (criminal investigatory).",
+      "contact_template": "Custodian of Records, {agency}"
+    },
+    "NM": {
+      "name": "New Mexico",
+      "law_name": "New Mexico Inspection of Public Records Act",
+      "statute": "NMSA 1978, § 14-2-1 et seq.",
+      "fee_limit": "$1.00 per page",
+      "response_days": 15,
+      "appeal_process": "District Court",
+      "notes": "Higher fee limit. ALPR contracts and policies are public. Individual records may be exempt under § 14-2-1(A)(4).",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "NY": {
+      "name": "New York",
+      "law_name": "New York Freedom of Information Law",
+      "statute": "Public Officers Law § 84 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 5,
+      "appeal_process": "Committee on Open Government or Supreme Court",
+      "notes": "Strong FOIL. ALPR contracts and policies are public. Individual records may be exempt under § 87(2)(e) (law enforcement).",
+      "contact_template": "Records Access Officer, {agency}"
+    },
+    "NC": {
+      "name": "North Carolina",
+      "law_name": "North Carolina Public Records Law",
+      "statute": "N.C.G.S. § 132-1 et seq.",
+      "fee_limit": "$0.15 per page",
+      "response_days": "Promptly",
+      "appeal_process": "Superior Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under § 132-1.4 (criminal investigatory).",
+      "contact_template": "Public Records Officer, {agency}"
+    },
+    "ND": {
+      "name": "North Dakota",
+      "law_name": "North Dakota Open Records Statute",
+      "statute": "N.D.C.C. § 44-04-18 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": "Promptly or within a reasonable time",
+      "appeal_process": "District Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be confidential under § 44-04-18.7.",
+      "contact_template": "Open Records Officer, {agency}"
+    },
+    "OH": {
+      "name": "Ohio",
+      "law_name": "Ohio Public Records Act",
+      "statute": "Ohio Rev. Code § 149.43",
+      "fee_limit": "$0.05 per page",
+      "response_days": "Promptly",
+      "appeal_process": "Ohio Court of Claims or Common Pleas Court",
+      "notes": "Strong law. ALPR contracts and policies are public. Individual records may be exempt under § 149.43(A)(1)(h) (confidential law enforcement investigatory records).",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "law_name": "Oklahoma Open Records Act",
+      "statute": "51 O.S. § 24A.1 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": "Promptly",
+      "appeal_process": "District Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under § 24A.8 (investigatory records).",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "OR": {
+      "name": "Oregon",
+      "law_name": "Oregon Public Records Law",
+      "statute": "ORS 192.311 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 15,
+      "appeal_process": "District Attorney or Circuit Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under ORS 192.345(3) (law enforcement investigatory).",
+      "contact_template": "Public Records Officer, {agency}"
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "law_name": "Pennsylvania Right-to-Know Law",
+      "statute": "65 P.S. § 67.101 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 5,
+      "appeal_process": "Office of Open Records or Commonwealth Court",
+      "notes": "Strong RTKL. ALPR contracts and policies are public. Individual records may be exempt under § 67.708 (investigatory).",
+      "contact_template": "Open Records Officer, {agency}"
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "law_name": "Rhode Island Access to Public Records Act",
+      "statute": "R.I. Gen. Laws § 38-2-1 et seq.",
+      "fee_limit": "$0.15 per page",
+      "response_days": 10,
+      "appeal_process": "Rhode Island Attorney General or Superior Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under § 38-2-2(4)(D) (law enforcement).",
+      "contact_template": "APRA Officer, {agency}"
+    },
+    "SC": {
+      "name": "South Carolina",
+      "law_name": "South Carolina Freedom of Information Act",
+      "statute": "S.C. Code Ann. § 30-4-10 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 15,
+      "appeal_process": "Circuit Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under § 30-4-40(a)(3) (criminal investigative).",
+      "contact_template": "FOIA Officer, {agency}"
+    },
+    "SD": {
+      "name": "South Dakota",
+      "law_name": "South Dakota Open Records Law",
+      "statute": "SDCL § 1-27-1 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 10,
+      "appeal_process": "Circuit Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under SDCL 1-27-1.5(7).",
+      "contact_template": "Records Officer, {agency}"
+    },
+    "TN": {
+      "name": "Tennessee",
+      "law_name": "Tennessee Public Records Act",
+      "statute": "T.C.A. § 10-7-501 et seq.",
+      "fee_limit": "$0.15 per page",
+      "response_days": 7,
+      "appeal_process": "Chancery or Circuit Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be confidential under § 10-7-504(a)(2) (investigatory).",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "TX": {
+      "name": "Texas",
+      "law_name": "Texas Public Information Act",
+      "statute": "Gov. Code, Chapter 552",
+      "fee_limit": "$0.10 per page",
+      "response_days": 10,
+      "appeal_process": "Texas Attorney General or District Court",
+      "notes": "Strong TPIA. ALPR contracts and policies are public. Individual records may be exempt under Gov. Code § 552.108 (law enforcement).",
+      "contact_template": "Public Information Officer, {agency}"
+    },
+    "UT": {
+      "name": "Utah",
+      "law_name": "Utah Government Records Access and Management Act",
+      "statute": "Utah Code Ann. § 63G-2-101 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 10,
+      "appeal_process": "State Records Committee or District Court",
+      "notes": "Strong GRAMA. ALPR contracts and policies are public. Individual records may be protected under § 63G-2-305(10).",
+      "contact_template": "Records Officer, {agency}"
+    },
+    "VT": {
+      "name": "Vermont",
+      "law_name": "Vermont Public Records Act",
+      "statute": "1 V.S.A. § 315 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": "Promptly",
+      "appeal_process": "Superior Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under 1 V.S.A. § 317(c)(5) (law enforcement).",
+      "contact_template": "Public Records Officer, {agency}"
+    },
+    "VA": {
+      "name": "Virginia",
+      "law_name": "Virginia Freedom of Information Act",
+      "statute": "Va. Code Ann. § 2.2-3700 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 5,
+      "appeal_process": "Virginia Freedom of Information Advisory Council or Circuit Court",
+      "notes": "Strong FOIA. ALPR contracts and policies are public. Individual records may be exempt under § 2.2-3706(F)(1) (criminal investigative).",
+      "contact_template": "FOIA Officer, {agency}"
+    },
+    "WA": {
+      "name": "Washington",
+      "law_name": "Washington Public Records Act",
+      "statute": "RCW 42.56",
+      "fee_limit": "$0.15 per page",
+      "response_days": 5,
+      "appeal_process": "Superior Court",
+      "notes": "Strong PRA. ALPR contracts and policies are public. Individual records may be exempt under RCW 42.56.240 (investigatory).",
+      "contact_template": "Public Records Officer, {agency}"
+    },
+    "WV": {
+      "name": "West Virginia",
+      "law_name": "West Virginia Freedom of Information Act",
+      "statute": "W. Va. Code § 29B-1-1 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": 5,
+      "appeal_process": "Circuit Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under § 29B-1-4(a)(4) (law enforcement).",
+      "contact_template": "FOIA Officer, {agency}"
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "law_name": "Wisconsin Open Records Law",
+      "statute": "Wis. Stat. § 19.31 et seq.",
+      "fee_limit": "$0.25 per page",
+      "response_days": "Promptly",
+      "appeal_process": "Circuit Court",
+      "notes": "Strong law. ALPR contracts and policies are public. Individual records may be exempt under § 19.35(1)(am) (investigatory).",
+      "contact_template": "Legal Custodian, {agency}"
+    },
+    "WY": {
+      "name": "Wyoming",
+      "law_name": "Wyoming Public Records Act",
+      "statute": "Wyo. Stat. § 16-4-201 et seq.",
+      "fee_limit": "$0.10 per page",
+      "response_days": 30,
+      "appeal_process": "District Court",
+      "notes": "Longer response window. ALPR contracts and policies are public. Individual records may be exempt under § 16-4-203(d)(v).",
+      "contact_template": "Records Custodian, {agency}"
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "law_name": "District of Columbia Freedom of Information Act",
+      "statute": "D.C. Code § 2-531 et seq.",
+      "fee_limit": "$0.15 per page",
+      "response_days": 15,
+      "appeal_process": "Mayor's Office or D.C. Superior Court",
+      "notes": "ALPR contracts and policies are public. Individual records may be exempt under D.C. Code § 2-534(a)(3).",
+      "contact_template": "FOIA Officer, {agency}"
+    }
+  }
+}
